@@ -1,12 +1,12 @@
 # Site settings
-title:
-email:
+title: "S4B.Expert Solutions for Business"
+email: "biuro@s4b.expert"
 description: > # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "" # the base hostname & protocol for your site
+url: "https://s4b.expert" # the base hostname & protocol for your site
 
 twitter_username:
-github_username:
+github_username: "plazmat"
 
 # Build settings
 markdown: kramdown
