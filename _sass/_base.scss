@@ -70,7 +70,7 @@ aside {
 // Navigation
 
 .navbar-default {
-    background-color: white;
+    background-color: rgb(255, 255, 255);
     border-color: rgba($theme-dark, .5);
     @include sans-serif-font;
     @include transition-all;
@@ -112,7 +112,7 @@ aside {
         background-color: transparent;
         border-color: rgba(white, .3);
         .navbar-header .navbar-brand {
-            color: rgba(white, .7);
+            color: rgba(rgb(0, 0, 0), .7);
             &:hover,
             &:focus {
                 color: rgb(255, 255, 255);
@@ -120,9 +120,9 @@ aside {
         }
         .nav > li > a,
         .nav > li > a:focus {
-            color: rgba(rgb(255, 255, 255), 1);
+            color: rgba(rgb(0, 0, 0), 1);
             &:hover {
-                color: rgb(0, 0, 0);
+                color: rgb(0, 185, 83);
             }
         }
         &.affix {
