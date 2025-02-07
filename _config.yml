@@ -2,6 +2,7 @@
 title: "S4B.Expert Solutions for Business"
 biuromail: "biuro@s4b.expert"
 zakupymail: "zakupy@s4b.expert"
+telefon: "+48 660 668 800"
 adres: "ul. Podwale 83/18, 50-414 Wrocław, Polska"
 description: > # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog/

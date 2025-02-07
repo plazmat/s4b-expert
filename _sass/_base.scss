@@ -90,7 +90,7 @@ aside {
             > a:focus {
                 text-transform: uppercase;
                 font-weight: 700;
-                font-size: 13px;
+                font-size: 20px;
                 color: $theme-dark;
                 &:hover {
                     color: $theme-primary;
@@ -122,7 +122,7 @@ aside {
         .nav > li > a:focus {
             color: rgba(rgb(0, 0, 0), 1);
             &:hover {
-                color: rgb(0, 185, 83);
+                color: rgb(255, 255, 255);
             }
         }
         &.affix {
