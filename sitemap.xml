@@ -15,18 +15,24 @@ permalink: /sitemap.xml
     <priority>1.0</priority>
   </url>
 
+  {%- comment -%} Dodaj tylko strony HTML; wyklucz zasoby (css/js/xml/json/map, katalogi assets/css/js/img/fonts) {%- endcomment -%}
   {%- for page in site.pages -%}
-    {%- if page.sitemap != false and page.url and page.url != '/' and page.permalink != '/sitemap.xml' -%}
-      <url>
-        <loc>{{ base }}{{ page.url | replace: 'index.html', '' }}</loc>
-        {%- if page.last_modified_at -%}
-          <lastmod>{{ page.last_modified_at | date_to_xmlschema }}</lastmod>
-        {%- elsif site.time -%}
-          <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
-        {%- endif -%}
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-      </url>
+    {%- assign url = page.url -%}
+    {%- if page.sitemap != false and url and url != '/' and page.permalink != '/sitemap.xml' -%}
+      {%- if url contains '.html' or url | slice: -1 == '/' -%}
+        {%- unless url contains '.xml' or url contains '.json' or url contains '.css' or url contains '.js' or url contains '.map' or url contains '/assets/' or url contains '/css/' or url contains '/js/' or url contains '/img/' or url contains '/font-awesome/' or url contains '/fonts/' -%}
+          <url>
+            <loc>{{ base }}{{ url | replace: 'index.html', '' }}</loc>
+            {%- if page.last_modified_at -%}
+              <lastmod>{{ page.last_modified_at | date_to_xmlschema }}</lastmod>
+            {%- elsif site.time -%}
+              <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+            {%- endif -%}
+            <changefreq>monthly</changefreq>
+            <priority>0.6</priority>
+          </url>
+        {%- endunless -%}
+      {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
 
